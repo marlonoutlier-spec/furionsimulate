@@ -1,0 +1,2 @@
+<?php require __DIR__.'/../includes/bootstrap.php'; $msg=''; if($_SERVER['REQUEST_METHOD']==='POST'){verify_csrf();$s=$db->prepare('UPDATE users SET password_hash=?,reset_token=NULL WHERE reset_token=?');$s->execute([password_hash($_POST['password'],PASSWORD_DEFAULT),$_POST['token']]);$msg='Password updated';}
+?><form method="post"><input type="hidden" name="_csrf" value="<?=csrf_token()?>"><input name="token" placeholder="token"><input type="password" name="password"><button>Reset</button><?=$msg?></form>

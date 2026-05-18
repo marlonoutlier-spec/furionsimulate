@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../includes/bootstrap.php'; $token=$_GET['token']??''; $s=$db->prepare('UPDATE users SET email_verified_at=NOW(),verify_token=NULL WHERE verify_token=?');$s->execute([$token]); echo 'Email verified';
