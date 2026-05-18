@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/includes/seguranca.php'; ?>
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<link rel='stylesheet' href='/assets/css/style.css'></head><body><header class='top logo-wrap'><div class='container'><img src='/assets/img/logo.png' alt='OrgânicTrack AI' style='height:60px'><a class='btn' href='/cadastro.php'>Começar Grátis</a></div></header><main class='container'><h1>Você sabe de onde vêm suas vendas pelo orgânico?</h1><p>Rastreie cada clique...</p></main><script src='/assets/js/app.js'></script></body></html>
