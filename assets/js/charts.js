@@ -1,1 +1,2 @@
-function initChartLine(id,labels,vis,clk){new Chart(document.getElementById(id),{type:'line',data:{labels,datasets:[{label:'Visitas',data:vis,borderColor:'#2DD4BF'},{label:'Checkout',data:clk,borderColor:'#00FFD1'}]}})}
+function drawBars(canvas, points){const c=canvas.getContext('2d');const w=canvas.width=canvas.offsetWidth*2,h=canvas.height=canvas.offsetHeight*2;c.scale(2,2);c.clearRect(0,0,w,h);const max=Math.max(...points,10),bw=(canvas.offsetWidth-20)/points.length;points.forEach((v,i)=>{const bh=(v/max)*(canvas.offsetHeight-40);c.fillStyle='#7c8cff';c.fillRect(10+i*bw,canvas.offsetHeight-20-bh,bw-8,bh);});}
+window.addEventListener('load',()=>document.querySelectorAll('[data-bars]').forEach(el=>drawBars(el,el.dataset.bars.split(',').map(Number))));

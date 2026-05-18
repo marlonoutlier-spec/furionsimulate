@@ -1,3 +1,0 @@
-<?php require_once __DIR__.'/includes/seguranca.php'; ?>
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<link rel='stylesheet' href='/assets/css/style.css'></head><body><?php require_once __DIR__.'/includes/auth.php'; $u=require_login(); ?><main class='container'><h1>Dashboard</h1><p>Olá, <?=h($u['nome'])?></p><canvas id='l'></canvas><script src='https://cdn.jsdelivr.net/npm/chart.js'></script><script src='/assets/js/charts.js'></script><script>initChartLine('l',['Seg','Ter'],[10,20],[1,3])</script></main><script src='/assets/js/app.js'></script></body></html>

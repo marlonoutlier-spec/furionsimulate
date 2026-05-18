@@ -1,3 +1,0 @@
-<?php require_once __DIR__.'/includes/seguranca.php'; ?>
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<link rel='stylesheet' href='/assets/css/style.css'></head><body><?php require_once __DIR__.'/includes/auth.php'; $u=require_login(); ?><main class='container'><h1>Pixels</h1><form method='post'><input type='hidden' name='csrf_token' value='<?=csrf_token()?>'><input name='nome'><input name='url_autorizada'><button class='btn'>Criar pixel</button></form></main><script src='/assets/js/app.js'></script></body></html>

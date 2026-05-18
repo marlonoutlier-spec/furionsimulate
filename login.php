@@ -1,3 +1,0 @@
-<?php require_once __DIR__.'/includes/seguranca.php'; ?>
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
-<link rel='stylesheet' href='/assets/css/style.css'></head><body><main class='container'><h1>Entrar</h1><form method='post' action='/api/auth.php'><input type='hidden' name='csrf_token' value='<?=csrf_token()?>'><input name='email' type='email' required><input name='senha' type='password' required><button class='btn'>Entrar</button></form></main><script src='/assets/js/app.js'></script></body></html>
