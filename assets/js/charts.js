@@ -1,0 +1,1 @@
+function initChartLine(id,labels,vis,clk){new Chart(document.getElementById(id),{type:'line',data:{labels,datasets:[{label:'Visitas',data:vis,borderColor:'#2DD4BF'},{label:'Checkout',data:clk,borderColor:'#00FFD1'}]}})}

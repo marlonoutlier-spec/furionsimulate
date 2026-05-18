@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../includes/auth.php'; require_login(true); ?><!doctype html><html><head><link rel='stylesheet' href='/assets/css/style.css'></head><body><main class='container'><h1>Admin - index</h1></main></body></html>

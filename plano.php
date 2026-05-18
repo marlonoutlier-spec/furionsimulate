@@ -1,0 +1,3 @@
+<?php require_once __DIR__.'/includes/seguranca.php'; ?>
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<link rel='stylesheet' href='/assets/css/style.css'></head><body><?php require_once __DIR__.'/includes/auth.php'; require_login(); ?><main class='container'><h1>Planos</h1></main><script src='/assets/js/app.js'></script></body></html>
